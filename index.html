@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Para ti</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game" width="900" height="520"></canvas>
+
+  <div class="ui">
+    <div class="top">
+      <div class="pill" id="score">Estrellas: 0/10</div>
+      <div class="pill" id="time">Tiempo: 60</div>
+    </div>
+
+    <div class="center" id="overlay">
+      <div class="card">
+        <h1> Juego de Navidad</h1>
+        <p>
+          Mueve el corazón y recoge las estrellas</b>
+          <br/>Tienes <b>60 segundos</b>
+        </p>
+        <button id="startBtn">Empezar</button>
+        <p class="hint">Feliz Navidad mi amor</code></p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

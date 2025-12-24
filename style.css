@@ -1,0 +1,115 @@
+:root{
+  --bg:#0b1220;
+  --panel:#0f1b33cc;
+  --text:#e5e7eb;
+  --muted:#cbd5e1;
+  --accent:#fb7185;
+  --accent2:#38bdf8;
+  --gold:#fbbf24;
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  background: radial-gradient(1200px 700px at 30% 20%, #1a2c57 0%, var(--bg) 60%);
+  color:var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  overflow:hidden;
+}
+
+#game{
+  display:block;
+  width:min(940px, 96vw);
+  height:auto;
+  margin: 24px auto;
+  border-radius: 22px;
+  border: 1px solid #ffffff1a;
+  box-shadow: 0 18px 60px #00000055;
+  background: linear-gradient(180deg, #0b1220 0%, #08101f 100%);
+}
+
+.ui{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+}
+
+.top{
+  width:min(940px, 96vw);
+  margin: 18px auto 0;
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  pointer-events:none;
+}
+
+.pill{
+  pointer-events:none;
+  background: #0b1220cc;
+  border: 1px solid #ffffff1a;
+  padding: 10px 12px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-weight: 700;
+  backdrop-filter: blur(10px);
+}
+
+.center{
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  pointer-events:auto;
+}
+
+.card{
+  width:min(520px, 92vw);
+  background: var(--panel);
+  border: 1px solid #ffffff1a;
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 18px 60px #00000055;
+  backdrop-filter: blur(10px);
+}
+
+.card h1{ margin:0 0 8px; }
+.card p{ margin: 10px 0; color: var(--muted); line-height:1.6; }
+
+button{
+  pointer-events:auto;
+  border:none;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-weight: 900;
+  cursor:pointer;
+  background: linear-gradient(135deg, var(--accent), var(--gold));
+  color:#1f2937;
+}
+
+.hint{
+  opacity:.85;
+  font-size: 13px;
+}
+
+.toast{
+  position:absolute;
+  left:50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  background:#0b1220cc;
+  border:1px solid #ffffff1a;
+  border-radius: 16px;
+  padding: 10px 12px;
+  color: var(--text);
+  backdrop-filter: blur(10px);
+  max-width: min(720px, 92vw);
+  text-align:center;
+  opacity:0;
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events:none;
+}
+.toast.show{
+  opacity:1;
+  transform: translateX(-50%) translateY(-6px);
+}
